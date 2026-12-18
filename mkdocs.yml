@@ -5,6 +5,7 @@ nav:
   - AI/ML:
       - RoadMap: AIML/01RoadMap.md
       - Fundamentals: AIML/01Fundamentals.md
+      - AISetUP: AIML/01SetUp.md
       - Memory Management: AIML/02AI_Agent_Memory.md
       - Harness Engineering: AIML/03HarnessEngineering.md
 

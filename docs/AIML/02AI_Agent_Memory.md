@@ -5,12 +5,13 @@
 ### Human Memory Analogy
 
 - Human brain has mainly 4 types of memory - **_Short Term Memory, Factual Knowledge, Learned Skills, Personal Experience_**.
-
 ## CoALA Framework.
 
 - The framework that AI used to get the memory is called **CoALA** - **Cognitive Architecture for Language Agents** points the 4 types of memory - **_Working memory, Semantic memory, Procedural memory and Episodic memory_**.
 
 ### Working memory.
+
+
 
 - The context window of the LLM. Equivalent to RAM - fast, accessible and volatile.  
 - Its limited in size and its removed when the session is over. The max today is 1M token in a context window. 

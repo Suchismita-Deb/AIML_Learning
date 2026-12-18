@@ -25,6 +25,11 @@
     color: green !important;
 }
 
+.md-typeset a:not(.headerlink) {
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
+
 footer {
     display: none !important;
 }
